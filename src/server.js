@@ -81,7 +81,7 @@ app.get('/ruta-protegida', authMiddleware, (request, response) => {
 app.listen(
     8080, 
     () => {
-        console.log("Esto esta funcionado")
+        console.log("Esto esta funcionado... Por ahora...")
     }
 )
 
